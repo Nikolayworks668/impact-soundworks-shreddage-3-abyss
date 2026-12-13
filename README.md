@@ -69,3 +69,4 @@ Yes, the mixer panel lets you assign individual strings and mic positions to sep
 Shreddage 3 Abyss is a product of Impact Soundworks. Kontakt is a trademark of Native Instruments. Windows is a trademark of Microsoft. All other names belong to their respective owners.
 
 <!-- m:b9b2b5a541 -->
+
